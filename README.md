@@ -11,7 +11,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Edit content
 Everything (shop name, address, timings, WhatsApp number, map, categories, products, FAQ, hero text) is in `content/content.json`.
 - Add a photo: put the file in `images/` and set the matching `"image"` (or `"images": [...]`) path, e.g. `"image": "images/nighties.webp"`. Empty = a marked `[ADD: …]` placeholder is shown.
-- Add a phone number in `contact.phone` (e.g. `+917207634772`) to enable the "Call us" buttons.
+- Phone: `contact.phone` uses the same number as WhatsApp (+917207634772); change it there if the call number differs.
 - Add social links: `"social": [{"name": "Instagram", "url": "https://…"}]`.
 - Add a product: copy an entry in `products` with a new unique `id`.
 
@@ -27,7 +27,7 @@ Repo Settings → Pages → Source: "Deploy from a branch" → choose the branch
 - [ ] Logo (header currently uses the shop name as text)
 - [ ] Hero photos (2), category/product photos (8), lifestyle photo for the hotspot section, featured product photo, shop-front photo
 - [ ] Prices / offers (to show prices and Sale badges)
-- [ ] Phone number for calling (WhatsApp number is already set)
+- [x] Phone = WhatsApp number (confirmed)
 - [ ] Social media links, email
 - [ ] Return / exchange policy (policies page), customer reviews, video – add if wanted
 - [ ] Convert photos to WebP and add `srcset` sizes when photos arrive
