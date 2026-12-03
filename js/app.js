@@ -1,4 +1,4 @@
-/* Sri Santhi Selection - static site. All shop details live in content/content.json */
+/* Sri Santhi Selection - static site. All shop details live in content/content/content.js */
 (() => {
   "use strict";
 
@@ -344,15 +344,9 @@
   };
 
   /* ---------- boot ---------- */
-  async function boot() {
-    try {
-      const res = await fetch("content/content.json");
-      if (!res.ok) throw new Error(res.status);
-      C = await res.json();
-    } catch (err) {
-      $("#main").innerHTML = `<p style="padding:48px 24px;text-align:center">Could not load shop details. If you opened this file directly, run a local server (see README).</p>`;
-      return;
-    }
+  function boot() {
+    C = window.SITE_CONTENT;
+    if (!C) { $("#main").innerHTML = '<p style="padding:48px 24px;text-align:center">Could not load shop details (content/content.js).</p>'; return; }
     Cart.load();
     renderHeader();
     $("#main").innerHTML = (pages[page] || pages.notfound)();

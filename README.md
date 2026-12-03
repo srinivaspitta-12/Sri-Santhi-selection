@@ -3,13 +3,10 @@
 Static site (plain HTML, CSS, JS – no build step) for GitHub Pages. Orders go to WhatsApp via a cart.
 
 ## Run locally
-```bash
-python3 -m http.server 8000   # then open http://localhost:8000
-```
-(A local server is needed because the page loads `content/content.json`.)
+Just double-click `index.html` – no server needed.
 
 ## Edit content
-Everything (shop name, address, timings, WhatsApp number, map, categories, products, FAQ, hero text) is in `content/content.json`.
+Everything (shop name, address, timings, WhatsApp number, map, categories, products, FAQ, hero text) is in `content/content.js`.
 - Add a photo: put the file in `images/` and set the matching `"image"` (or `"images": [...]`) path, e.g. `"image": "images/nighties.webp"`. Empty = a marked `[ADD: …]` placeholder is shown.
 - Phone: `contact.phone` uses the same number as WhatsApp (+917207634772); change it there if the call number differs.
 - Add social links: `"social": [{"name": "Instagram", "url": "https://…"}]`.
