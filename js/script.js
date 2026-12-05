@@ -9,9 +9,22 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function inr(n) { return "₹" + Number(n).toLocaleString("en-IN"); }
   var params = new URLSearchParams(location.search);
-  var DEMO = params.get("demo") === "1" || (sessionStorage.getItem("ss_demo") === "1" && params.get("demo") !== "0");
-  if (params.get("demo") === "0") sessionStorage.removeItem("ss_demo");
-  if (DEMO) sessionStorage.setItem("ss_demo", "1");
+  /* storage that survives blocked localStorage (private mode / sandboxed frames): falls back to window.name */
+  var mem = {};
+  try { if (/^ssmem:/.test(window.name)) mem = JSON.parse(window.name.slice(6)) || {}; } catch (e) { mem = {}; }
+  function load(k, d) {
+    try { var v = localStorage.getItem(k); if (v !== null) return JSON.parse(v) || d; } catch (e) { /* blocked */ }
+    return mem[k] !== undefined && mem[k] !== null ? mem[k] : d;
+  }
+  function save(k, v) {
+    mem[k] = v;
+    try { if (!window.name || /^ssmem:/.test(window.name)) window.name = "ssmem:" + JSON.stringify(mem); } catch (e) { /* ignore */ }
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* blocked or full */ }
+  }
+  var PREVIEW_DEMO = false; /* set true only in a hosted preview copy */
+  var DEMO = params.get("demo") === "1" || ((PREVIEW_DEMO || load("ss_demo", 0) === 1) && params.get("demo") !== "0");
+  if (params.get("demo") === "0") save("ss_demo", 0);
+  if (DEMO && params.get("demo") === "1") save("ss_demo", 1);
   var SUF = DEMO ? "_demo" : "";
   var reduceMotion = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var S;
@@ -27,8 +40,6 @@
     return (g.types || []).indexOf(p.type) > -1;
   }
   function productsOf(g) { return S.products.filter(function (p) { return inGroup(p, g); }); }
-  function load(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
-  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage full or blocked */ } }
   var HUES = [345, 330, 20, 300, 355, 10, 320, 340, 25];
   function hueOf(str) { var n = 0; for (var i = 0; i < str.length; i++) n += str.charCodeAt(i); return HUES[n % HUES.length]; }
 
