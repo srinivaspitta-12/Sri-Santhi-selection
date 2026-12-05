@@ -430,7 +430,7 @@
           '<div class="lact"><div class="qty"><button data-q="-1" data-i="' + i + '" aria-label="Decrease quantity">−</button><span aria-live="polite">' + l.qty + '</span><button data-q="1" data-i="' + i + '" aria-label="Increase quantity">+</button></div><button class="linkbtn" data-rm="' + i + '">Remove</button></div></div></li>';
       }).join("");
       m.innerHTML = '<div class="wrap"><h1 class="ptitle">Your Cart</h1><div class="cartgrid"><ul class="lines">' + items + "</ul>" +
-        '<aside class="summary"><h2>Price summary</h2><dl><div><dt>Items</dt><dd>' + qty + "</dd></div><div><dt>" + (unpriced ? "Total (priced items)" : "Total") + "</dt><dd>" + inr(total) + "</dd></div></dl>" +
+        '<aside class="summary"><h2>Price summary</h2><dl><div><dt>Items</dt><dd>' + qty + "</dd></div><div><dt>" + (unpriced && total ? "Total (priced items)" : "Total") + "</dt><dd>" + (unpriced && !total ? "To be confirmed" : inr(total)) + "</dd></div></dl>" +
         (unpriced ? '<p class="muted">Some items have no price listed. We will confirm prices on WhatsApp.</p>' : "") +
         (S.taxNote && !unpriced ? '<p class="muted">' + esc(S.taxNote) + "</p>" : "") +
         '<a class="btn wa wide" id="order" target="_blank" rel="noopener" href="' + wa(buildOrder(rows, total, unpriced)) + '">' + I.wa + ' Order on WhatsApp</a><p class="muted">No online payment. Payment and delivery are confirmed with the shop on WhatsApp.</p><a class="linkbtn" href="category.html">Continue shopping</a></aside></div></div>';
