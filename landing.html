@@ -107,6 +107,32 @@ footer a{color:var(--gold)}
 @media(max-width:760px){.visit{grid-template-columns:1fr}}
 @media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gbtn{transition:none}}
+
+/* hero grid (challenge-page style) */
+.hero-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:stretch;max-width:980px;margin:28px auto 0;text-align:left}
+.hero-grid .hero-photo{margin:0;max-width:none;aspect-ratio:auto;min-height:340px}
+.evcard{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:20px}
+.evcard .join{font-weight:800;font-size:1.05rem;color:var(--gold);margin-bottom:12px}
+.evcard .tiles{margin:0;grid-template-columns:1fr 1fr}
+.evcard .gbtn{max-width:none}
+.incl{margin-top:14px;text-align:center;font-size:.92rem}
+.incl mark{background:rgba(242,184,75,.22);color:#fff;padding:2px 8px;border-radius:6px;font-weight:700}
+.livetag{background:#fff;color:var(--wa);font-weight:800;font-size:.7rem;letter-spacing:.06em;border-radius:999px;padding:3px 10px;margin-bottom:4px}
+/* locked surprises */
+.aud-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.aud-ic{font-size:1.8rem;margin-bottom:6px}
+/* roadmap */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.scard{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 20px 20px;box-shadow:0 14px 30px -20px rgba(74,29,79,.55)}
+.scard .num{position:absolute;top:-14px;left:18px;width:34px;height:34px;border-radius:50%;background:var(--rose);color:#fff;font-weight:800;display:grid;place-items:center}
+.scard .ic{font-size:1.8rem}
+.scard .tag{display:inline-block;background:var(--rose-soft);color:var(--plum2);font-weight:800;font-size:.75rem;border-radius:999px;padding:3px 10px;margin:4px 0}
+.scard h3{color:var(--plum2);font-size:1.1rem;margin:4px 0}
+.scard .q{font-weight:700;color:var(--rose);font-size:.92rem;margin-bottom:4px}
+.scard p{color:var(--sub);font-size:.95rem}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center;max-width:900px;margin:0 auto}
+.about .hero-photo{margin:0;max-width:none}
+@media(max-width:760px){.hero-grid,.about{grid-template-columns:1fr}.hero-grid .hero-photo{order:-1;min-height:260px}.evcard .tiles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -115,7 +141,7 @@ footer a{color:var(--gold)}
   <div class="brand">Sri Santhi <b>Selection</b></div>
   <a class="btn-sm" href="#chat">WhatsApp →</a>
 </div>
-<div class="topbar">📍 కందకం రోడ్, దుర్గమ్మ గుడి ఎదురుగా, రాజమహేంద్రవరం &nbsp;•&nbsp; 7 రోజులు Open</div>
+<div class="topbar">🌸 FREE Size Help &nbsp;•&nbsp; WhatsApp లో Chat &nbsp;•&nbsp; 📍 కందకం రోడ్, రాజమహేంద్రవరం &nbsp;•&nbsp; 7 రోజులు Open</div>
 
 <!-- HERO -->
 <header class="hero dark">
@@ -129,22 +155,27 @@ footer a{color:var(--gold)}
       <span>✅ షాప్ కి రాలేకపోయినా WhatsApp లో</span>
       <span>✅ సంకోచం లేకుండా అడగండి</span>
     </div>
-    <div class="center">
-      <a class="gbtn" id="chat" href="https://wa.me/917207634772?text=Hello%20Sri%20Santhi%20Selection%2C%20I%20would%20like%20to%20know%20about%20your%20night%20wear%20and%20inner%20wear." target="_blank" rel="noopener">
-        <b>WhatsApp లో Chat చేయండి →</b>
-        <small>Size, Colour, Price — అన్నీ అడగండి</small>
-      </a>
-    </div>
-    <div class="tiles">
-      <div class="tile"><small>📍 ఎక్కడ</small><b>Kandakam Road, Durgamma Temple ఎదురుగా</b></div>
-      <div class="tile"><small>🕙 సోమ – శని</small><b>10:00 AM – 9:30 PM</b></div>
-      <div class="tile"><small>🕓 ఆదివారం</small><b>4:00 PM – 8:30 PM</b></div>
-      <div class="tile"><small>📞 Call / WhatsApp</small><b>72076 34772</b></div>
-    </div>
-    <!-- ADD: put a photo at images/hero.webp and uncomment the img below -->
-    <div class="hero-photo" role="img" aria-label="Shop photo placeholder">
-      <!-- <img src="images/hero.webp" alt="Sri Santhi Selection shop, Rajahmundry" width="380" height="475"> -->
-      [ADD: షాప్ / Product Photo]
+    <div class="hero-grid">
+      <!-- ADD: put a photo at images/hero.webp and uncomment the img below -->
+      <div class="hero-photo" role="img" aria-label="Shop photo placeholder">
+        <!-- <img src="images/hero.webp" alt="Sri Santhi Selection shop, Rajahmundry" width="380" height="475"> -->
+        [ADD: షాప్ / Product Photo]
+      </div>
+      <div class="evcard">
+        <div class="join">మీ Comfort కోసం: WhatsApp లో Size, Colour, Price అడగండి</div>
+        <div class="tiles">
+          <div class="tile"><small>📍 ఎక్కడ</small><b>Kandakam Road, Durgamma Temple ఎదురుగా</b></div>
+          <div class="tile"><small>🕙 సోమ – శని</small><b>10:00 AM – 9:30 PM</b></div>
+          <div class="tile"><small>🕓 ఆదివారం</small><b>4:00 PM – 8:30 PM</b></div>
+          <div class="tile"><small>📞 Call / WhatsApp</small><b>72076 34772</b></div>
+        </div>
+        <a class="gbtn" id="chat" href="https://wa.me/917207634772?text=Hello%20Sri%20Santhi%20Selection%2C%20I%20would%20like%20to%20know%20about%20your%20night%20wear%20and%20inner%20wear." target="_blank" rel="noopener">
+          <span class="livetag">● WHATSAPP లో REPLY</span>
+          <b>YES! నాకు Size Help కావాలి →</b>
+          <small>పూర్తిగా FREE · ఒక్క రూపాయి కూడా లేదు</small>
+        </a>
+        <p class="incl">Includes <mark>Size Help</mark> + <mark>Fabric Guidance</mark> + <mark>WhatsApp Ordering</mark></p>
+      </div>
     </div>
   </div>
 </header>
@@ -203,15 +234,32 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
-<!-- TIPS -->
+<!-- CURIOSITY -->
+<section class="dark">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">🔒 మీరు తెలుసుకోబోయేవి</span><h2>మొదటి Chat లోనే మీరు <span class="gold">ఏం తెలుసుకుంటారు?</span></h2><p>అన్నీ ఇక్కడే చెప్పను 😉 ఈ 3 మాత్రం Chat లో చెప్తాం.</p></div>
+    <div class="aud-grid">
+      <div class="aud"><div class="aud-ic">🔒</div><h3>మీ సరైన Size</h3><p>Size తెలియకపోయినా, ఎలా సరిచూసుకోవాలో సులభంగా చెప్తాం.</p></div>
+      <div class="aud"><div class="aud-ic">🔒</div><h3>మీ వాతావరణానికి Fabric</h3><p>రోజంతా హాయిగా ఉండే Fabric ఏదో తెలుస్తుంది.</p></div>
+      <div class="aud"><div class="aud-ic">🔒</div><h3>మీ అవసరానికి Style</h3><p>ఇంట్లో, నిద్రకు, పాలిచ్చే సమయంలో — ఏది సరిపోతుందో చెప్తాం.</p></div>
+    </div>
+    <div class="center"><a class="gbtn" href="https://wa.me/917207634772?text=Hello%2C%20I%20need%20help%20choosing." target="_blank" rel="noopener"><span class="livetag">● WHATSAPP</span><b>నా Size Help అడగండి: FREE →</b></a></div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
 <section class="alt">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">💡 ఉపయోగకరమైన చిట్కాలు</span><h2>సరైనది ఎంచుకోవడానికి <span style="color:var(--rose)">3 సింపుల్ చిట్కాలు</span></h2></div>
-    <div class="tips">
-      <div class="tip"><h3>Size మీద దృష్టి</h3><p>Fit సరిగ్గా ఉంటే రోజంతా సౌకర్యం. Size డౌట్ ఉంటే షాప్ లో Try చేయండి లేదా WhatsApp లో అడగండి.</p></div>
-      <div class="tip"><h3>Fabric ని గమనించండి</h3><p>మన వాతావరణానికి మృదువైన, గాలి ఆడే Fabric ఎక్కువ సౌకర్యంగా ఉంటుంది. కొనే ముందు Fabric గురించి అడగండి.</p></div>
-      <div class="tip"><h3>అవసరానికి తగ్గ Style</h3><p>ఇంట్లో, నిద్రకు, పాలిచ్చే సమయంలో — ఒక్కో అవసరానికి ఒక్కో Style సరిపోతుంది.</p></div>
+    <div class="sec-head"><span class="eyebrow">🗺️ మీ Comfort Journey</span><h2>6 Steps. <span style="color:var(--rose)">ఒక్క హాయైన ఫలితం.</span></h2><p>WhatsApp లో మొదలుపెట్టి, ఇంట్లో హాయిగా వేసుకునే వరకు.</p></div>
+    <div class="grid-3">
+      <div class="scard"><span class="num">1</span><div class="ic">💬</div><span class="tag">STEP 1</span><h3>Message చేయండి</h3><p class="q">మీకు ఏం కావాలో చెప్పండి</p><p>Nighty, Night Suit, Bra, Feeding Nighty — ఏదైనా అడగండి.</p></div>
+      <div class="scard"><span class="num">2</span><div class="ic">📏</div><span class="tag">STEP 2</span><h3>Size చూసుకోండి</h3><p class="q">సరైన Fit కోసం</p><p>Size తెలియకపోతే సహాయం చేస్తాం.</p></div>
+      <div class="scard"><span class="num">3</span><div class="ic">🧵</div><span class="tag">STEP 3</span><h3>Fabric ఎంచుకోండి</h3><p class="q">మృదువైనది, గాలి ఆడేది</p><p>కొనే ముందు Fabric గురించి అడిగి తెలుసుకోండి.</p></div>
+      <div class="scard"><span class="num">4</span><div class="ic">🎨</div><span class="tag">STEP 4</span><h3>Colour &amp; Style</h3><p class="q">మీ ఇష్టానికి తగ్గట్టు</p><p>అందుబాటులో ఉన్న Colours, Styles తెలుసుకోండి.</p></div>
+      <div class="scard"><span class="num">5</span><div class="ic">🏪</div><span class="tag">STEP 5</span><h3>షాప్ కి రండి</h3><p class="q">Try చేసి చూడండి</p><p>Kandakam Road, Durgamma Temple ఎదురుగా. వారంలో 7 రోజులు.</p></div>
+      <div class="scard"><span class="num">6</span><div class="ic">🌙</div><span class="tag">STEP 6</span><h3>హాయిగా వేసుకోండి</h3><p class="q">Comfort తో ప్రతి రోజు</p><p>ఇంటికి తీసుకెళ్ళి, ఇబ్బంది లేకుండా వాడండి.</p></div>
     </div>
+    <div class="center"><a class="gbtn" href="https://wa.me/917207634772?text=Hello%20Sri%20Santhi%20Selection%2C%20I%20would%20like%20to%20know%20about%20your%20products." target="_blank" rel="noopener"><span class="livetag">● WHATSAPP</span><b>Step 1 మొదలుపెట్టండి: FREE →</b></a></div>
   </div>
 </section>
 
@@ -245,8 +293,23 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
-<!-- FAQ -->
+<!-- ABOUT -->
 <section>
+  <div class="wrap">
+    <div class="about">
+      <div class="hero-photo" role="img" aria-label="Owner photo placeholder">[ADD: Owner / Shop Team Photo]</div>
+      <div>
+        <span class="eyebrow">🏪 మా గురించి</span>
+        <h2 style="font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.35">Sri Santhi <span style="color:var(--rose)">Selection</span></h2>
+        <p style="margin-top:10px;color:var(--sub)">రాజమహేంద్రవరం, కందకం రోడ్ లో ఉన్న మహిళల Night Wear &amp; Inner Wear షాప్. సౌకర్యమైన, మీకు సరిపోయే వాటిని ఎంచుకోవడంలో సహాయం చేయడమే మా లక్ష్యం.</p>
+        <p style="margin-top:8px;color:var(--sub)">[ADD: షాప్ ఎప్పటి నుండి ఉంది, మీ సొంత మాటల్లో 2 లైన్లు]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
   <div class="wrap">
     <div class="sec-head"><span class="eyebrow">❓ FAQ</span><h2>మీకు ఉండే <span style="color:var(--rose)">ప్రశ్నలు</span></h2></div>
     <div class="faq">
