@@ -1,30 +1,20 @@
-# Sri Santhi Selection – website
+# Sri Santhi Selection - online store
 
-Static site (plain HTML, CSS, JS – no build step) for GitHub Pages. Orders go to WhatsApp via a cart.
+Plain HTML, CSS and JavaScript. No backend, no build step. Orders go to WhatsApp (+91 72076 34772).
 
-## Run locally
-Just double-click `index.html` – no server needed.
+## Pages
+`index.html` home · `category.html` (?c=nightwear, ?q=search, ?brand=) · `product.html?id=` · `cart.html` · `wishlist.html` · `help.html?p=store|track|contact|shipping|returns|privacy|terms`
 
-## Edit content
-Everything (shop name, address, timings, WhatsApp number, map, categories, products, FAQ, hero text) is in `content/content.js`.
-- Add a photo: put the file in `images/` and set the matching `"image"` (or `"images": [...]`) path, e.g. `"image": "images/nighties.webp"`. Empty = a marked `[ADD: …]` placeholder is shown.
-- Phone: `contact.phone` uses the same number as WhatsApp (+917207634772); change it there if the call number differs.
-- Add social links: `"social": [{"name": "Instagram", "url": "https://…"}]`.
-- Add a product: copy an entry in `products` with a new unique `id`.
+## Edit your store: ONE file
+Everything lives in **`js/products.js`**: shop details, menu, banners, brands, products, prices, sizes, colours, size chart, policies.
+Prices are `null` until you fill them: the site then shows "Ask price on WhatsApp".
+Every `[ADD: ...]` box on the site is a placeholder waiting for your real detail (logo, photos, policies, size chart, brands).
 
-## Deploy (GitHub Pages)
-Repo Settings → Pages → Source: "Deploy from a branch" → choose the branch and `/ (root)`. All links are relative, so it works under `/<repo>/`.
+## Preview with sample data
+Open any page with `?demo=1` (e.g. `index.html?demo=1`) to see the full design with FAKE sample products from `js/products.demo.js`. Use `?demo=0` to switch off. Delete the demo file any time.
 
-## Assumptions
-- Catalogue + WhatsApp cart (no online payment). No prices are shown because none were supplied; "ask on WhatsApp" is shown.
-- Contact form and feedback box open WhatsApp with the typed message (no backend needed).
-- Sections without content (testimonials, blog, brands, video, sale badges, popup, gallery, policies) are left out.
+## Photos
+Put images in an `images/` folder and set `images: ["images/x.webp"]` on a product, `logo: "images/logo.png"` in `shop`, and `image:` on banners.
 
-## Missing content checklist
-- [ ] Logo (header currently uses the shop name as text)
-- [ ] Hero photos (2), category/product photos (8), lifestyle photo for the hotspot section, featured product photo, shop-front photo
-- [ ] Prices / offers (to show prices and Sale badges)
-- [x] Phone = WhatsApp number (confirmed)
-- [ ] Social media links, email
-- [ ] Return / exchange policy (policies page), customer reviews, video – add if wanted
-- [ ] Convert photos to WebP and add `srcset` sizes when photos arrive
+## Older pages
+`landing.html` and `store.html` are earlier standalone pages that read `content/content.js`; they are unchanged.
