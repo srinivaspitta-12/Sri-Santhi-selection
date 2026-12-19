@@ -15,6 +15,7 @@
     document.querySelectorAll("[data-i18n-ph]").forEach(e => e.placeholder = t(e.dataset.i18nPh));
     document.querySelectorAll("[data-i18n-aria]").forEach(e => e.setAttribute("aria-label", t(e.dataset.i18nAria)));
     document.querySelectorAll("[data-en]").forEach(e => e.textContent = lang === "te" ? e.dataset.te : e.dataset.en);
+    document.documentElement.classList.add("i18n-ready");
   }
   function setLang(l) { lang = l; localStorage.setItem("sss_lang", l); applyLang(); document.dispatchEvent(new Event("langchange")); }
 
@@ -35,7 +36,7 @@
     return `<a class="card ${p.in_stock ? "" : "oos"}" href="product.html?id=${encodeURIComponent(p.id)}">
       <div class="card-img">${img(p.images[0], name)}
         <div class="badges">${p.is_new ? `<span class="b b-new">${t("new")}</span>` : ""}${p.offer_tag ? `<span class="b b-off">${esc(p.offer_tag)}</span>` : ""}${!p.in_stock ? `<span class="b b-oos">${t("outOfStock")}</span>` : ""}</div></div>
-      <div class="card-body"><h3>${esc(name)}</h3>
+      <div class="card-body"><p class="card-t">${esc(name)}</p>
       <p class="price"><strong>${rupee(p.price)}</strong>${off ? ` <s>${rupee(p.mrp)}</s> <span class="save">${off}%</span>` : ""}</p></div></a>`;
   }
 
@@ -55,7 +56,7 @@
         <a class="logo" href="index.html" aria-label="${esc(S.name)}"><span class="logo-te">${esc(S.nameTe)}</span><span class="logo-en">${esc(S.name)}</span></a>
         <nav id="nav" class="nav" aria-label="Main">${nav.map(([k, h]) => `<a href="${h}" data-i18n="${k}" ${page === k ? 'aria-current="page"' : ""}></a>`).join("")}</nav>
         <div class="hdr-act">
-          <button class="lang" id="langBtn" type="button" data-i18n="lang" aria-label="Language"></button>
+          <button class="lang" id="langBtn" type="button" data-i18n="lang" lang="en"></button>
           <a class="btn btn-sm btn-wa hide-m" href="${waLink("Hello Sri Santhi Selection, I would like to know about your products.")}" target="_blank" rel="noopener" data-i18n="waOrder"></a>
           <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu"><span></span><span></span><span></span></button>
         </div></div></header>`;
@@ -70,10 +71,10 @@
         <div><div class="logo-te light">${esc(S.nameTe)}</div><div class="logo-en light">${esc(S.name)}</div>
           <p class="muted-l">${esc(S.address)}</p>
           <p><a href="tel:+91${S.phone}">+91 ${S.phone}</a></p></div>
-        <div><h4 data-i18n="quickLinks"></h4><ul class="plain">
+        <div><h2 data-i18n="quickLinks"></h2><ul class="plain">
           <li><a href="index.html" data-i18n="home"></a></li><li><a href="shop.html" data-i18n="shop"></a></li>
           <li><a href="shop.html?tag=offer" data-i18n="offers"></a></li><li><a href="about.html" data-i18n="about"></a></li><li><a href="contact.html" data-i18n="contact"></a></li></ul></div>
-        <div><h4 data-i18n="followUs"></h4><ul class="plain soc">
+        <div><h2 data-i18n="followUs"></h4><ul class="plain soc">
           <li><a href="${esc(so.facebook)}" target="_blank" rel="noopener">Facebook</a></li>
           <li><a href="${esc(so.instagram)}" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://wa.me/${S.whatsapp}" target="_blank" rel="noopener">WhatsApp</a></li>

@@ -32,7 +32,7 @@ img{max-width:100%;height:auto;display:block}a{color:var(--maroon)}h1,h2,h3,h4,p
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .card{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(123,18,48,.12)}
 .card-img{position:relative;aspect-ratio:4/5;background:var(--cream)}.card-img img{width:100%;height:100%;object-fit:cover}.card.oos img{opacity:.55}
-.card-body{padding:12px 14px 14px}.card h3{font:600 15px/1.4 var(--sans);margin-bottom:4px}.price{color:var(--maroon)}.price s{color:var(--sub);font-size:14px}.save{color:var(--wa);font-size:13px;font-weight:600}
+.card-body{padding:12px 14px 14px}.card-t{font:600 15px/1.4 var(--sans);margin-bottom:4px}.price{color:var(--maroon)}.price s{color:var(--sub);font-size:14px}.save{color:var(--wa);font-size:13px;font-weight:600}
 .badges{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.b{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
 .b-new{background:var(--gold);color:#2a1a1f}.b-off{background:var(--maroon);color:#fff}.b-oos{background:#444;color:#fff}
 .offers{display:grid;gap:12px;margin-bottom:20px}.offer{background:var(--cream);border-left:5px solid var(--gold);border-radius:12px;padding:16px 18px}.offer h3{color:var(--maroon);font-size:18px}
@@ -49,10 +49,22 @@ img{max-width:100%;height:auto;display:block}a{color:var(--maroon)}h1,h2,h3,h4,p
 .about{display:grid;gap:28px;align-items:center}.about p{margin-bottom:14px;max-width:62ch}.shopphoto{margin:0}.shopphoto img{border-radius:var(--r);width:100%}.shopphoto figcaption{font-size:14px;color:var(--sub);margin-top:6px}
 .contact{display:grid;gap:28px}.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.hours{list-style:none;padding:0;margin:4px 0 10px}.hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
 .enq{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:20px}.enq label{display:block;font-weight:600;margin:12px 0 4px}.enq input,.enq textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #cdbfc2;border-radius:10px;font:inherit}.enq button{margin-top:14px;width:100%}
-.ftr{background:var(--maroon-d);color:var(--cream);padding:40px 0 0;margin-top:0}.ftr a{color:var(--cream)}.ftr-grid{display:grid;gap:26px}.ftr h4{font:700 16px var(--sans);color:var(--gold);margin-bottom:8px}.ftr li a{display:inline-block;padding:6px 0;min-height:36px}.muted-l{color:#ecd3d9;margin:8px 0}.copy{border-top:1px solid #7a3045;margin-top:26px;padding:16px 0;font-size:14px;color:#ecd3d9}
+.ftr{background:var(--maroon-d);color:var(--cream);padding:40px 0 0;margin-top:0}.ftr a{color:var(--cream)}.ftr-grid{display:grid;gap:26px}.ftr h2{font:700 16px var(--sans);color:var(--gold);margin-bottom:8px}.ftr li a{display:inline-block;padding:6px 0;min-height:36px}.muted-l{color:#ecd3d9;margin:8px 0}.copy{border-top:1px solid #7a3045;margin-top:26px;padding:16px 0;font-size:14px;color:#ecd3d9}
 .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08)}.stickybar .btn{border-radius:12px}
 .hide-m{display:none}
 @media(min-width:700px){.cats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.whys{grid-template-columns:repeat(2,1fr)}.testis{grid-template-columns:repeat(2,1fr)}.loc,.about{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr 1fr}.contact .map,.contact>.center{grid-column:1/-1}.ftr-grid{grid-template-columns:2fr 1fr 1fr}.pd{grid-template-columns:1fr 1fr}.cta{flex-direction:row;flex-wrap:wrap}.hide-m{display:inline-flex}}
 @media(min-width:960px){body{padding-bottom:0}.stickybar{display:none}.burger{display:none}.nav{display:flex;position:static;flex-direction:row;gap:6px;border:0;padding:0}.nav a{border:0;padding:0 14px;min-height:44px}.grid{grid-template-columns:repeat(4,1fr)}.whys{grid-template-columns:repeat(4,1fr)}.testis{grid-template-columns:repeat(3,1fr)}.hero{padding:96px 0}.sec{padding:64px 0}}
 /* Telugu headings use the Telugu font (the serif face has no Telugu glyphs) */
 html[lang=te] .hero h1,html[lang=te] .h2,html[lang=te] .catcard h3,html[lang=te] .info h1{font-family:var(--sans);letter-spacing:0}
+
+/* reserve space so JS-rendered parts don't shift the page (CLS) */
+#site-header{min-height:97px}#site-footer{min-height:420px}#catGrid{min-height:330px}#newGrid,#offerGrid,#grid{min-height:340px}#testi{min-height:130px}#pd{min-height:560px}.hero{min-height:330px}
+@media(min-width:700px){#catGrid{min-height:170px}#newGrid,#offerGrid,#grid{min-height:420px}#site-footer{min-height:260px}}
+@media(min-width:960px){#site-header{min-height:110px}#newGrid,#offerGrid,#grid{min-height:360px}#site-footer{min-height:230px}}
+#chips{min-height:60px}.sortbar{min-height:60px}.h2#shopTitle{min-height:44px}
+#site-footer{min-height:580px}#grid{min-height:640px}
+@media(min-width:700px){#site-footer{min-height:270px}#grid{min-height:900px}}
+@media(min-width:960px){#site-footer{min-height:240px}#grid{min-height:360px}}
+
+/* hide text until translations are filled in, so nothing jumps */
+html:not(.i18n-ready) #main{visibility:hidden}
