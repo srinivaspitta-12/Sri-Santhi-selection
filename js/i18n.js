@@ -26,7 +26,21 @@ window.I18N = {
     quickLinks:"Quick links", followUs:"Follow us", rights:"All rights reserved.",
     seoHomeT:"Sri Santhi Selection – Nighties, Night Suits & Innerwear in Rajahmundry",
     paymentNote:"UPI payment is shown only if the shop has switched it on.",
-    skip:"Skip to content", menu:"Menu", loading:"Loading…"
+    skip:"Skip to content", menu:"Menu", loading:"Loading…",
+    ourStore:"Our Store", contactUs:"Contact Us", searchPh:"Search nighties, bras, panties…", search:"Search", sizeGuide:"Size Guide",
+    wishlist:"Wishlist", cart:"Cart", account:"Help & account", newArrivalsM:"New Arrivals", sale:"Sale", shopNow:"Shop Now",
+    ourCollection:"Our Collection", topCategories:"Top Categories", helpT:"Help", visitUsF:"Visit Us", closeT:"Close",
+    addToCart:"Add to cart", added:"Added to cart", cartEmpty:"Your cart is empty.", sendOrder:"Send order on WhatsApp", remove:"Remove", total:"Total",
+    cartNote:"We will confirm availability and payment on WhatsApp. Pay at the shop, on delivery, or by UPI.",
+    wishlistEmpty:"No favourites yet. Tap the heart on any product.", wishlistTitle:"Your favourites", saveFav:"Save to favourites", removeFav:"Remove from favourites",
+    pause:"Pause slideshow", play:"Play slideshow", prev:"Previous slide", next:"Next slide", slide:"Go to slide",
+    helpTitle:"How can we help?", helpText:"Chat with us on WhatsApp, call the shop, or visit us. No login needed.",
+    sgTitle:"Size Guide", sgMeasure:"How to measure", sgBra:"Bras: measure under the bust for the band size, and around the fullest part of the bust for the cup. The difference tells the cup size.",
+    sgWear:"Nighties, night suits, leggings: measure around the fullest part of the bust, waist and hips, and compare with the size shown on the product.",
+    sgNote:"Sizes differ slightly between brands. Not sure? Our team will help you choose the right size.", sgAsk:"Ask for my size on WhatsApp",
+    sgMsg:"Hello Sri Santhi Selection, please help me choose my size.", results:"results for", clearSearch:"Clear search",
+    footAbout:"About Us", footContact:"Contact", footStore:"Our Store", orderWaT:"WhatsApp Order",
+    shipTitle:"Cart", items:"items", qty:"Qty", viewCart:"View cart", continueShop:"Continue shopping"
   },
   te: {
     home:"హోమ్", shop:"షాప్", offers:"ఆఫర్లు", about:"మా గురించి", contact:"సంప్రదించండి", allProducts:"అన్ని ఉత్పత్తులు",
@@ -54,6 +68,20 @@ window.I18N = {
     quickLinks:"త్వరిత లింకులు", followUs:"మమ్మల్ని అనుసరించండి", rights:"అన్ని హక్కులు రిజర్వ్ చేయబడ్డాయి.",
     seoHomeT:"శ్రీ శాంతి సెలక్షన్ – రాజమహేంద్రవరంలో నైటీలు, నైట్ సూట్లు & ఇన్నర్‌వేర్",
     paymentNote:"షాప్ ఆన్ చేస్తేనే UPI చెల్లింపు కనిపిస్తుంది.",
-    skip:"కంటెంట్‌కు వెళ్లండి", menu:"మెనూ", loading:"లోడ్ అవుతోంది…"
+    skip:"కంటెంట్‌కు వెళ్లండి", menu:"మెనూ", loading:"లోడ్ అవుతోంది…",
+    ourStore:"మా షాప్", contactUs:"సంప్రదించండి", searchPh:"నైటీలు, బ్రాలు, పాంటీలు వెతకండి…", search:"వెతకండి", sizeGuide:"సైజ్ గైడ్",
+    wishlist:"ఇష్టమైనవి", cart:"కార్ట్", account:"సహాయం", newArrivalsM:"కొత్త రాకలు", sale:"సేల్", shopNow:"ఇప్పుడే కొనండి",
+    ourCollection:"మా కలెక్షన్", topCategories:"ముఖ్య కేటగిరీలు", helpT:"సహాయం", visitUsF:"మా షాప్‌కి రండి", closeT:"మూసివేయి",
+    addToCart:"కార్ట్‌లో వేయండి", added:"కార్ట్‌లో చేరింది", cartEmpty:"మీ కార్ట్ ఖాళీగా ఉంది.", sendOrder:"వాట్సాప్‌లో ఆర్డర్ పంపండి", remove:"తొలగించు", total:"మొత్తం",
+    cartNote:"లభ్యత మరియు చెల్లింపును వాట్సాప్‌లో నిర్ధారిస్తాము. షాప్‌లో, డెలివరీ సమయంలో లేదా UPI తో చెల్లించవచ్చు.",
+    wishlistEmpty:"ఇంకా ఇష్టమైనవి లేవు. ఏదైనా ఉత్పత్తిపై గుండె గుర్తును నొక్కండి.", wishlistTitle:"మీ ఇష్టమైనవి", saveFav:"ఇష్టమైనవాటిలో చేర్చండి", removeFav:"ఇష్టమైనవాటి నుండి తొలగించండి",
+    pause:"స్లైడ్‌షో ఆపండి", play:"స్లైడ్‌షో ప్లే చేయండి", prev:"ముందు స్లైడ్", next:"తర్వాతి స్లైడ్", slide:"స్లైడ్‌కు వెళ్లండి",
+    helpTitle:"మేము ఎలా సహాయం చేయగలం?", helpText:"వాట్సాప్‌లో చాట్ చేయండి, షాప్‌కి కాల్ చేయండి లేదా నేరుగా రండి. లాగిన్ అవసరం లేదు.",
+    sgTitle:"సైజ్ గైడ్", sgMeasure:"కొలత ఎలా తీసుకోవాలి", sgBra:"బ్రాలు: బ్యాండ్ సైజ్ కోసం బస్ట్ కింద, కప్ కోసం బస్ట్ అత్యంత వెడల్పు భాగం చుట్టూ కొలవండి. రెండింటి తేడా కప్ సైజ్.",
+    sgWear:"నైటీలు, నైట్ సూట్లు, లెగ్గింగ్స్: బస్ట్, నడుము, తుంటి చుట్టూ కొలిచి, ఉత్పత్తిపై చూపిన సైజ్‌తో పోల్చండి.",
+    sgNote:"బ్రాండ్‌ను బట్టి సైజులు కొంచెం మారతాయి. తెలియకపోతే మా సిబ్బంది సరైన సైజ్ ఎంచుకోవడానికి సహాయం చేస్తారు.", sgAsk:"నా సైజ్ కోసం వాట్సాప్‌లో అడగండి",
+    sgMsg:"నమస్కారం శ్రీ శాంతి సెలక్షన్, నాకు సరైన సైజ్ ఎంచుకోవడంలో సహాయం చేయండి.", results:"ఫలితాలు:", clearSearch:"వెతుకుడు తొలగించండి",
+    footAbout:"మా గురించి", footContact:"సంప్రదించండి", footStore:"మా షాప్", orderWaT:"వాట్సాప్ ఆర్డర్",
+    shipTitle:"కార్ట్", items:"వస్తువులు", qty:"సంఖ్య", viewCart:"కార్ట్ చూడండి", continueShop:"షాపింగ్ కొనసాగించండి"
   }
 };

@@ -18,13 +18,17 @@ window.SSS = {
     ],
     social: { facebook: "#", instagram: "#", youtube: "#" }   // TODO: replace "#" with real page links
   },
-  // Categories. Add a sub-category here and it appears everywhere.
+  // Categories shown in the menu, cards and admin. "sub" lists are optional.
   categories: [
-    { slug: "nighties", en: "Nighties & Night Suits", te: "నైటీలు & నైట్ సూట్లు",
-      subs: [ { slug: "nighties", en: "Nighties", te: "నైటీలు" }, { slug: "night-suits", en: "Night Suits", te: "నైట్ సూట్లు" } ] },
-    { slug: "innerwear", en: "Innerwear", te: "ఇన్నర్‌వేర్",
-      subs: [ { slug: "bra", en: "Bras", te: "బ్రాలు" }, { slug: "panties", en: "Panties", te: "పాంటీలు" },
-              { slug: "camisoles", en: "Camisoles", te: "కామిసోల్స్" }, { slug: "slips", en: "Slips & Shapewear", te: "స్లిప్స్ & షేప్‌వేర్" } ] }
+    { slug: "nightwear", en: "Nightwear", te: "నైట్‌వేర్", blurb: "Nighties, night suits and night pants.", blurbTe: "నైటీలు, నైట్ సూట్లు, నైట్ ప్యాంట్లు.",
+      subs: [ { slug: "nighties", en: "Nighties", te: "నైటీలు" }, { slug: "night-suits", en: "Night Suits", te: "నైట్ సూట్లు" }, { slug: "night-pants", en: "Night Pants", te: "నైట్ ప్యాంట్లు" } ] },
+    { slug: "bras", en: "Bras", te: "బ్రాలు", blurb: "Everyday, padded and comfort bras.", blurbTe: "రోజువారీ, ప్యాడెడ్, కంఫర్ట్ బ్రాలు.", subs: [] },
+    { slug: "panties", en: "Panties", te: "పాంటీలు", blurb: "Soft cotton panties, singles and packs.", blurbTe: "మృదువైన కాటన్ పాంటీలు.", subs: [] },
+    { slug: "camis-slips", en: "Camis & Slips", te: "కామిసోల్స్ & స్లిప్స్", blurb: "Camisoles and slips for everyday wear.", blurbTe: "రోజువారీ కామిసోల్స్, స్లిప్స్.", subs: [] },
+    { slug: "shapewear", en: "Shapewear", te: "షేప్‌వేర్", blurb: "Smooth, comfortable support.", blurbTe: "సౌకర్యవంతమైన సపోర్ట్ వేర్.", subs: [] },
+    { slug: "activewear", en: "Activewear", te: "యాక్టివ్‌వేర్", blurb: "Leggings and activewear.", blurbTe: "లెగ్గింగ్స్, యాక్టివ్‌వేర్.",
+      subs: [ { slug: "leggings", en: "Leggings", te: "లెగ్గింగ్స్" }, { slug: "activewear", en: "Activewear", te: "యాక్టివ్‌వేర్" } ] },
+    { slug: "maternity", en: "Maternity", te: "మెటర్నిటీ", blurb: "Maternity and feeding wear.", blurbTe: "మెటర్నిటీ, ఫీడింగ్ వేర్.", subs: [] }
   ],
   // ---- Backend (Supabase). Leave blank = DEMO MODE (sample products, admin saves only in this browser). ----
   supabaseUrl: "",

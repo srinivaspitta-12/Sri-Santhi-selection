@@ -9,3 +9,6 @@ Old versions of the site are kept untouched in `legacy/`.
 - `data/sample.json` – sample products used in demo mode
 - `supabase/schema.sql` – database, login rules and photo storage
 - `docs/SETUP.md` – step-by-step: Supabase, hosting, GoDaddy DNS, Google Search Console, Business Profile, payment
+
+## Storefront layout (v2)
+Header, category menu, hero carousel, cart (sends order to WhatsApp), wishlist (saved on the visitor's phone) and Size Guide live in `js/common.js`. Categories are defined in `js/config.js`.

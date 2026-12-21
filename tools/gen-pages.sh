@@ -19,7 +19,7 @@ cat > "$1" <<EOF
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="css/site.css">
 $6
 </head>
@@ -42,18 +42,20 @@ LB='<script type="application/ld+json">{"@context":"https://schema.org","@type":
 # ---------- HOME ----------
 head index.html home "Sri Santhi Selection – Nighties, Night Suits &amp; Innerwear in Rajahmundry | శ్రీ శాంతి సెలక్షన్" "Women's nighties, night suits and innerwear shop in Rajahmundry (Rajamahendravaram). Trusted for 20 years. Kandakam Road, opposite Durgamma Temple. Order on WhatsApp." / "$LB"
 cat >> index.html <<'EOF'
-<section id="hero" class="hero"><div class="wrap hero-in">
-  <p class="eyebrow" data-i18n="tagline"></p>
-  <h1 id="heroTitle">Comfort you can trust</h1>
-  <p id="heroSub" class="lead"></p>
-  <div class="hero-cta"><a class="btn btn-gold btn-lg" href="shop.html" data-i18n="heroCta"></a><a class="btn btn-ghost btn-lg" href="contact.html" data-i18n="heroCta2"></a></div>
-</div></section>
+<section id="hero" class="hero" aria-roledescription="carousel" aria-label="Featured offers">
+  <div id="slides" class="slides"><div class="slide v0"><div class="wrap sin"><div class="stext"><h1>Soft Nights, Easy Days</h1><p>Nighties, night suits and more, chosen for comfort.</p></div></div></div></div>
+  <button id="prevBtn" class="arrow l" type="button" data-i18n-aria="prev">‹</button><button id="nextBtn" class="arrow r" type="button" data-i18n-aria="next">›</button>
+  <div id="heroCtl" class="hero-ctl"><div id="dots" class="dots"></div><button id="pauseBtn" class="pausebtn" type="button" aria-pressed="false">&#10074;&#10074;</button></div>
+</section>
 
-<section class="sec"><div class="wrap"><h2 class="h2" data-i18n="shopByCategory"></h2><div id="catGrid" class="cats"></div></div></section>
+<section class="sec"><div class="wrap"><h2 class="h2" data-i18n="shopByCategory"></h2><div id="catGrid" class="cats-row"></div></div></section>
 
-<section class="sec alt"><div class="wrap"><div class="sec-head"><h2 class="h2" data-i18n="newArrivals"></h2><a class="more" href="shop.html?tag=new" data-i18n="viewAll"></a></div><div id="newGrid" class="grid"></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sec-head"><h2 class="h2" data-i18n="ourCollection"></h2><a id="colMore" class="more" href="shop.html" data-i18n="viewAll"></a></div>
+  <div id="tabs" class="chips" role="group" aria-label="Categories"></div><div id="colGrid" class="grid"></div></div></section>
 
-<section id="offersSec" class="sec"><div class="wrap"><div class="sec-head"><h2 class="h2" data-i18n="offersTitle"></h2><a class="more" href="shop.html?tag=offer" data-i18n="viewAll"></a></div>
+<section id="newSec" class="sec"><div class="wrap"><div class="sec-head"><h2 class="h2" data-i18n="newArrivals"></h2><a class="more" href="shop.html?tag=new" data-i18n="viewAll"></a></div><div id="newGrid" class="grid"></div></div></section>
+
+<section id="offersSec" class="sec alt"><div class="wrap"><div class="sec-head"><h2 class="h2" data-i18n="offersTitle"></h2><a class="more" href="shop.html?tag=offer" data-i18n="viewAll"></a></div>
   <div id="offerNotes" class="offers"></div><div id="offerGrid" class="grid"></div></div></section>
 
 <section class="sec why"><div class="wrap"><h2 class="h2 light" data-i18n="whyTitle"></h2><div class="whys">
@@ -79,6 +81,14 @@ cat >> shop.html <<'EOF'
 EOF
 foot shop.html
 
+# ---------- WISHLIST ----------
+head wishlist.html wishlist "Your favourites – Sri Santhi Selection Rajahmundry" "Products you saved on this phone." /wishlist
+cat >> wishlist.html <<'EOF'
+<section class="sec"><div class="wrap"><h1 class="h2" data-i18n="wishlistTitle"></h1><div id="grid" class="grid"></div></div></section>
+EOF
+foot wishlist.html
+sed -i 's|<meta name="description"|<meta name="robots" content="noindex"><meta name="description"|' wishlist.html
+
 # ---------- PRODUCT ----------
 head product.html product "Product – Sri Santhi Selection Rajahmundry" "Product details, sizes and price at Sri Santhi Selection, Rajahmundry. Order on WhatsApp." /product
 cat >> product.html <<'EOF'
@@ -98,7 +108,7 @@ foot about.html
 # ---------- CONTACT ----------
 head contact.html contact "Contact Sri Santhi Selection – Address, Phone, WhatsApp &amp; Map, Rajahmundry" "Visit Sri Santhi Selection on Kandakam Road, opposite Durgamma Temple, Rajahmundry. Call or WhatsApp +91 7207634772. Shop timings and Google Maps directions." /contact "$LB"
 cat >> contact.html <<'EOF'
-<section class="sec"><div class="wrap"><h1 class="h2" data-i18n="contactTitle"></h1><div class="contact">
+<section class="sec"><div class="wrap"><h1 class="h2" id="contact" data-i18n="contactTitle"></h1><div class="contact">
  <div><h2 class="h3" data-i18n="address"></h2><p>Kandakam Road, opposite Durgamma Temple,<br>Rajahmundry (Rajamahendravaram), Andhra Pradesh</p>
   <h2 class="h3" data-i18n="phone"></h2><p><a href="tel:+917207634772">+91 72076 34772</a></p>
   <p class="row"><a class="btn btn-wa" href="https://wa.me/917207634772" target="_blank" rel="noopener" data-i18n="waOrder"></a><a class="btn btn-call" href="tel:+917207634772" data-i18n="callNow"></a></p>

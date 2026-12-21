@@ -82,33 +82,37 @@
   };
 
   /* ---------- offers / banner / reviews ---------- */
-  let offers = [], testis = [], banner = {};
+  let offers = [], testis = [], banners = [];
   const row = (o, i, k, f) => `<div class="box rowx" data-k="${k}" data-i="${i}">${f.map(([n, l, tx]) => `<label>${l}</label>${tx ? `<textarea rows="2" data-f="${n}">${esc(o[n] || "")}</textarea>` : `<input data-f="${n}" value="${esc(o[n] || "")}">`}`).join("")}
     ${k === "o" ? `<label class="sw"><input type="checkbox" data-f="active" ${o.active ? "checked" : ""}> <span>Show this offer</span></label>` : ""}<button class="mini del" data-rm="${k}${i}" type="button">Remove</button></div>`;
   function fillOffers() {
-    offers = (settings.offers || []).map(x => ({ ...x })); testis = (settings.testimonials || []).map(x => ({ ...x })); banner = { ...((settings.banners || [])[0] || { active: true, link: "shop.html" }) };
+    offers = (settings.offers || []).map(x => ({ ...x })); testis = (settings.testimonials || []).map(x => ({ ...x })); banners = (settings.banners || []).map(x => ({ ...x }));
     drawOffers();
   }
   function drawOffers() {
-    $("#bannerBox").innerHTML = [["title", "Headline (English)"], ["title_te", "Headline (Telugu)"], ["subtitle", "Sub-text (English)"], ["subtitle_te", "Sub-text (Telugu)"]].map(([n, l]) => `<label>${l}</label><input data-b="${n}" value="${esc(banner[n] || "")}">`).join("") +
-      `<label>Banner photo</label><div class="photos">${banner.image ? `<div><img src="${esc(banner.image)}" alt="Banner"><button type="button" id="rmBanner">×</button></div>` : ""}</div><input type="file" id="bFile" accept="image/*">`;
+    $("#bannerBox").innerHTML = banners.map((b, i) => `<div class="rowx" data-bi="${i}">` + [["title", "Headline (English)"], ["title_te", "Headline (Telugu)"], ["subtitle", "Sub-text (English)"], ["subtitle_te", "Sub-text (Telugu)"], ["link", "Button goes to (e.g. shop.html?cat=bras)"]].map(([n, l]) => `<label>${l}</label><input data-b="${n}" value="${esc(b[n] || "")}">`).join("") +
+      `<label>Banner photo (optional)</label><div class="photos">${b.image ? `<div><img src="${esc(b.image)}" alt="Banner ${i + 1}"><button type="button" data-rmimg="${i}" aria-label="Remove photo">×</button></div>` : ""}</div><input type="file" data-bfile="${i}" accept="image/*">
+      <label class="sw"><input type="checkbox" data-b="active" ${b.active !== false ? "checked" : ""}> <span>Show this slide</span></label><button class="mini del" type="button" data-rmb="${i}">Remove slide</button></div>`).join("") + `<button id="addBanner" class="btn btn-o" type="button">+ Add slide</button>`;
     $("#offerBox").innerHTML = offers.map((o, i) => row(o, i, "o", [["title", "Title (English)"], ["title_te", "Title (Telugu)"], ["text", "Text (English)", 1], ["text_te", "Text (Telugu)", 1]])).join("");
     $("#testiBox").innerHTML = testis.map((o, i) => row(o, i, "t", [["name", "Customer name"], ["text", "Review (English)", 1], ["text_te", "Review (Telugu)", 1]])).join("");
   }
   function collect() {
-    document.querySelectorAll("[data-b]").forEach(i => banner[i.dataset.b] = i.value);
+    document.querySelectorAll("#bannerBox [data-bi]").forEach(r => { const b = banners[+r.dataset.bi];
+      r.querySelectorAll("[data-b]").forEach(i => b[i.dataset.b] = i.type === "checkbox" ? i.checked : i.value); });
     document.querySelectorAll("#offerBox .rowx,#testiBox .rowx").forEach(r => { const a = r.dataset.k === "o" ? offers : testis, o = a[+r.dataset.i];
       r.querySelectorAll("[data-f]").forEach(f => o[f.dataset.f] = f.type === "checkbox" ? f.checked : f.value); });
   }
   $("#t-offers").addEventListener("click", e => {
-    if (e.target.id === "rmBanner") { collect(); banner.image = ""; drawOffers(); }
-    const rm = e.target.dataset.rm; if (rm) { collect(); (rm[0] === "o" ? offers : testis).splice(+rm.slice(1), 1); drawOffers(); }
+    const d = e.target.dataset;
+    if (d.rmimg !== undefined) { collect(); banners[+d.rmimg].image = ""; drawOffers(); }
+    if (d.rmb !== undefined) { collect(); banners.splice(+d.rmb, 1); drawOffers(); }
+    if (e.target.id === "addBanner") { collect(); banners.push({ active: true, link: "shop.html" }); drawOffers(); }
+    if (d.rm) { collect(); (d.rm[0] === "o" ? offers : testis).splice(+d.rm.slice(1), 1); drawOffers(); }
   });
-  $("#t-offers").addEventListener("change", async e => { if (e.target.id === "bFile") { collect(); try { banner.image = await Store.uploadImage(e.target.files[0]); drawOffers(); } catch (err) { alert(err.message); } } });
+  $("#t-offers").addEventListener("change", async e => { const i = e.target.dataset.bfile; if (i !== undefined) { collect(); try { banners[+i].image = await Store.uploadImage(e.target.files[0]); drawOffers(); } catch (err) { alert(err.message); } } });
   $("#addOffer").onclick = () => { collect(); offers.push({ active: true }); drawOffers(); };
   $("#addTesti").onclick = () => { collect(); testis.push({}); drawOffers(); };
-  $("#saveOffers").onclick = async () => { collect(); try { banner.active = true;
-    await Store.saveSetting("banners", [banner]); await Store.saveSetting("offers", offers); await Store.saveSetting("testimonials", testis); toast("Saved ✓"); } catch (err) { alert("Could not save: " + err.message); } };
+  $("#saveOffers").onclick = async () => { collect(); try { await Store.saveSetting("banners", banners); await Store.saveSetting("offers", offers); await Store.saveSetting("testimonials", testis); toast("Saved ✓"); } catch (err) { alert("Could not save: " + err.message); } };
 
   /* ---------- payment ---------- */
   function fillPay() { const p = settings.payment || {}; $("#payOn").checked = !!p.enabled; $("#upi").value = p.upi_id || ""; $("#payee").value = p.payee_name || C.shop.name; }

@@ -1,25 +1,299 @@
 {
-  "products": [
-    {"id":"s1","name":"Cotton Printed Nighty","name_te":"కాటన్ ప్రింటెడ్ నైటీ","category":"nighties","sub":"nighties","price":449,"mrp":599,"sizes":["M","L","XL","XXL"],"images":[],"description":"Soft breathable cotton nighty with a relaxed fit. Perfect for everyday comfort.","description_te":"మృదువైన, గాలి ఆడే కాటన్ నైటీ. రోజువారీ సౌకర్యానికి సరైనది.","offer_tag":"25% OFF","is_new":false,"in_stock":true},
-    {"id":"s2","name":"Floral Maxi Nighty","name_te":"ఫ్లోరల్ మాక్సీ నైటీ","category":"nighties","sub":"nighties","price":599,"mrp":0,"sizes":["L","XL","XXL"],"images":[],"description":"Full-length floral maxi nighty in a light, flowy fabric.","description_te":"తేలికైన, ఫ్లోయీ ఫ్యాబ్రిక్‌తో ఫుల్-లెంగ్త్ ఫ్లోరల్ నైటీ.","offer_tag":"","is_new":true,"in_stock":true},
-    {"id":"s3","name":"Two-Piece Night Suit (Top & Pyjama)","name_te":"టూ-పీస్ నైట్ సూట్ (టాప్ & పైజామా)","category":"nighties","sub":"night-suits","price":749,"mrp":899,"sizes":["M","L","XL"],"images":[],"description":"Comfortable top and pyjama set in soft cotton blend.","description_te":"మృదువైన కాటన్ బ్లెండ్‌తో టాప్ & పైజామా సెట్.","offer_tag":"Festival Offer","is_new":true,"in_stock":true},
-    {"id":"s4","name":"Satin Night Suit","name_te":"శాటిన్ నైట్ సూట్","category":"nighties","sub":"night-suits","price":999,"mrp":0,"sizes":["S","M","L","XL"],"images":[],"description":"Smooth satin night suit with piping detail.","description_te":"పైపింగ్ డిజైన్‌తో నునుపైన శాటిన్ నైట్ సూట్.","offer_tag":"","is_new":false,"in_stock":true},
-    {"id":"s5","name":"Everyday Cotton Bra","name_te":"ఎవ్రీడే కాటన్ బ్రా","category":"innerwear","sub":"bra","price":249,"mrp":0,"sizes":["30B","32B","34B","36B","38B"],"images":[],"description":"Comfortable non-padded cotton bra for all-day wear.","description_te":"రోజంతా ధరించడానికి సౌకర్యవంతమైన నాన్-ప్యాడెడ్ కాటన్ బ్రా.","offer_tag":"","is_new":false,"in_stock":true},
-    {"id":"s6","name":"Padded T-Shirt Bra","name_te":"ప్యాడెడ్ టీ-షర్ట్ బ్రా","category":"innerwear","sub":"bra","price":399,"mrp":499,"sizes":["32B","34B","36B","32C","34C"],"images":[],"description":"Light padded, seamless-look bra for a smooth fit under tops.","description_te":"టాప్స్ కింద స్మూత్ ఫిట్ కోసం లైట్ ప్యాడెడ్ బ్రా.","offer_tag":"20% OFF","is_new":true,"in_stock":true},
-    {"id":"s7","name":"Cotton Panties (Pack of 3)","name_te":"కాటన్ పాంటీలు (3 ప్యాక్)","category":"innerwear","sub":"panties","price":299,"mrp":0,"sizes":["S","M","L","XL","XXL"],"images":[],"description":"Soft stretch cotton briefs, pack of three.","description_te":"మృదువైన స్ట్రెచ్ కాటన్ బ్రీఫ్స్, 3 ప్యాక్.","offer_tag":"","is_new":false,"in_stock":true},
-    {"id":"s8","name":"Cotton Camisole","name_te":"కాటన్ కామిసోల్","category":"innerwear","sub":"camisoles","price":199,"mrp":0,"sizes":["S","M","L","XL"],"images":[],"description":"Slim-fit cotton camisole with adjustable straps.","description_te":"అడ్జస్టబుల్ స్ట్రాప్స్‌తో స్లిమ్-ఫిట్ కాటన్ కామిసోల్.","offer_tag":"","is_new":true,"in_stock":false},
-    {"id":"s9","name":"Full Slip","name_te":"ఫుల్ స్లిప్","category":"innerwear","sub":"slips","price":279,"mrp":0,"sizes":["S","M","L","XL"],"images":[],"description":"Comfortable full slip, ideal under sarees and kurtas.","description_te":"చీరలు, కుర్తాల కింద ధరించడానికి సౌకర్యవంతమైన ఫుల్ స్లిప్.","offer_tag":"","is_new":false,"in_stock":true}
-  ],
-  "settings": {
-    "payment": { "enabled": false, "upi_id": "", "payee_name": "Sri Santhi Selection" },
-    "banners": [
-      {"title":"Comfort you can trust","title_te":"నమ్మకమైన సౌకర్యం","subtitle":"Nighties, night suits & innerwear – 20 years of trust in Rajahmundry","subtitle_te":"నైటీలు, నైట్ సూట్లు & ఇన్నర్‌వేర్ – రాజమహేంద్రవరంలో 20 ఏళ్ల నమ్మకం","image":"","link":"shop.html","active":true}
-    ],
-    "offers": [
-      {"title":"Festival Offer","title_te":"పండుగ ఆఫర్","text":"Special prices on selected night suits. Visit the shop or order on WhatsApp.","text_te":"ఎంపిక చేసిన నైట్ సూట్లపై ప్రత్యేక ధరలు. షాప్‌కి రండి లేదా వాట్సాప్‌లో ఆర్డర్ చేయండి.","active":true}
-    ],
-    "testimonials": [
-      {"name":"Customer, Rajahmundry","text":"SAMPLE – replace with a real customer review.","text_te":"నమూనా – నిజమైన కస్టమర్ రివ్యూతో మార్చండి."}
-    ]
+ "products": [
+  {
+   "id": "s1",
+   "name": "Cotton Printed Nighty",
+   "name_te": "కాటన్ ప్రింటెడ్ నైటీ",
+   "category": "nightwear",
+   "sub": "nighties",
+   "price": 449,
+   "mrp": 599,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "images": [],
+   "description": "Soft breathable cotton nighty with a relaxed fit. Perfect for everyday comfort.",
+   "description_te": "మృదువైన, గాలి ఆడే కాటన్ నైటీ. రోజువారీ సౌకర్యానికి సరైనది.",
+   "offer_tag": "25% OFF",
+   "is_new": false,
+   "in_stock": true
+  },
+  {
+   "id": "s2",
+   "name": "Floral Maxi Nighty",
+   "name_te": "ఫ్లోరల్ మాక్సీ నైటీ",
+   "category": "nightwear",
+   "sub": "nighties",
+   "price": 599,
+   "mrp": 0,
+   "sizes": [
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "images": [],
+   "description": "Full-length floral maxi nighty in a light, flowy fabric.",
+   "description_te": "తేలికైన, ఫ్లోయీ ఫ్యాబ్రిక్‌తో ఫుల్-లెంగ్త్ ఫ్లోరల్ నైటీ.",
+   "offer_tag": "",
+   "is_new": true,
+   "in_stock": true
+  },
+  {
+   "id": "s3",
+   "name": "Two-Piece Night Suit (Top & Pyjama)",
+   "name_te": "టూ-పీస్ నైట్ సూట్ (టాప్ & పైజామా)",
+   "category": "nightwear",
+   "sub": "night-suits",
+   "price": 749,
+   "mrp": 899,
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [],
+   "description": "Comfortable top and pyjama set in soft cotton blend.",
+   "description_te": "మృదువైన కాటన్ బ్లెండ్‌తో టాప్ & పైజామా సెట్.",
+   "offer_tag": "Festival Offer",
+   "is_new": true,
+   "in_stock": true
+  },
+  {
+   "id": "s4",
+   "name": "Satin Night Suit",
+   "name_te": "శాటిన్ నైట్ సూట్",
+   "category": "nightwear",
+   "sub": "night-suits",
+   "price": 999,
+   "mrp": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [],
+   "description": "Smooth satin night suit with piping detail.",
+   "description_te": "పైపింగ్ డిజైన్‌తో నునుపైన శాటిన్ నైట్ సూట్.",
+   "offer_tag": "",
+   "is_new": false,
+   "in_stock": true
+  },
+  {
+   "id": "s5",
+   "name": "Everyday Cotton Bra",
+   "name_te": "ఎవ్రీడే కాటన్ బ్రా",
+   "category": "bras",
+   "sub": "",
+   "price": 249,
+   "mrp": 0,
+   "sizes": [
+    "30B",
+    "32B",
+    "34B",
+    "36B",
+    "38B"
+   ],
+   "images": [],
+   "description": "Comfortable non-padded cotton bra for all-day wear.",
+   "description_te": "రోజంతా ధరించడానికి సౌకర్యవంతమైన నాన్-ప్యాడెడ్ కాటన్ బ్రా.",
+   "offer_tag": "",
+   "is_new": false,
+   "in_stock": true
+  },
+  {
+   "id": "s6",
+   "name": "Padded T-Shirt Bra",
+   "name_te": "ప్యాడెడ్ టీ-షర్ట్ బ్రా",
+   "category": "bras",
+   "sub": "",
+   "price": 399,
+   "mrp": 499,
+   "sizes": [
+    "32B",
+    "34B",
+    "36B",
+    "32C",
+    "34C"
+   ],
+   "images": [],
+   "description": "Light padded, seamless-look bra for a smooth fit under tops.",
+   "description_te": "టాప్స్ కింద స్మూత్ ఫిట్ కోసం లైట్ ప్యాడెడ్ బ్రా.",
+   "offer_tag": "20% OFF",
+   "is_new": true,
+   "in_stock": true
+  },
+  {
+   "id": "s7",
+   "name": "Cotton Panties (Pack of 3)",
+   "name_te": "కాటన్ పాంటీలు (3 ప్యాక్)",
+   "category": "panties",
+   "sub": "",
+   "price": 299,
+   "mrp": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "images": [],
+   "description": "Soft stretch cotton briefs, pack of three.",
+   "description_te": "మృదువైన స్ట్రెచ్ కాటన్ బ్రీఫ్స్, 3 ప్యాక్.",
+   "offer_tag": "",
+   "is_new": false,
+   "in_stock": true
+  },
+  {
+   "id": "s8",
+   "name": "Cotton Camisole",
+   "name_te": "కాటన్ కామిసోల్",
+   "category": "camis-slips",
+   "sub": "",
+   "price": 199,
+   "mrp": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [],
+   "description": "Slim-fit cotton camisole with adjustable straps.",
+   "description_te": "అడ్జస్టబుల్ స్ట్రాప్స్‌తో స్లిమ్-ఫిట్ కాటన్ కామిసోల్.",
+   "offer_tag": "",
+   "is_new": true,
+   "in_stock": false
+  },
+  {
+   "id": "s9",
+   "name": "Full Slip",
+   "name_te": "ఫుల్ స్లిప్",
+   "category": "camis-slips",
+   "sub": "",
+   "price": 279,
+   "mrp": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [],
+   "description": "Comfortable full slip, ideal under sarees and kurtas.",
+   "description_te": "చీరలు, కుర్తాల కింద ధరించడానికి సౌకర్యవంతమైన ఫుల్ స్లిప్.",
+   "offer_tag": "",
+   "is_new": false,
+   "in_stock": true
+  },
+  {
+   "id": "s10",
+   "name": "Tummy Control Shapewear",
+   "name_te": "టమ్మీ కంట్రోల్ షేప్‌వేర్",
+   "category": "shapewear",
+   "sub": "",
+   "price": 549,
+   "mrp": 0,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "images": [],
+   "description": "Smooth, comfortable shaping brief for everyday wear.",
+   "description_te": "రోజువారీ ధరించడానికి సౌకర్యవంతమైన షేపింగ్ బ్రీఫ్.",
+   "offer_tag": "",
+   "is_new": false,
+   "in_stock": true
+  },
+  {
+   "id": "s11",
+   "name": "Stretch Cotton Leggings",
+   "name_te": "స్ట్రెచ్ కాటన్ లెగ్గింగ్స్",
+   "category": "activewear",
+   "sub": "leggings",
+   "price": 349,
+   "mrp": 0,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "images": [],
+   "description": "Soft stretch leggings that keep their shape.",
+   "description_te": "ఆకృతి కోల్పోని మృదువైన స్ట్రెచ్ లెగ్గింగ్స్.",
+   "offer_tag": "",
+   "is_new": true,
+   "in_stock": true
+  },
+  {
+   "id": "s12",
+   "name": "Maternity Feeding Nighty",
+   "name_te": "మెటర్నిటీ ఫీడింగ్ నైటీ",
+   "category": "maternity",
+   "sub": "",
+   "price": 699,
+   "mrp": 799,
+   "sizes": [
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "images": [],
+   "description": "Easy-access feeding nighty in soft cotton.",
+   "description_te": "మృదువైన కాటన్‌తో ఫీడింగ్ నైటీ.",
+   "offer_tag": "",
+   "is_new": false,
+   "in_stock": true
   }
+ ],
+ "settings": {
+  "payment": {
+   "enabled": false,
+   "upi_id": "",
+   "payee_name": "Sri Santhi Selection"
+  },
+  "banners": [
+   {
+    "title": "Soft Nights, Easy Days",
+    "title_te": "మృదువైన రాత్రులు, హాయైన పగళ్లు",
+    "subtitle": "Nighties, night suits and more, chosen for comfort.",
+    "subtitle_te": "సౌకర్యం కోసం ఎంచుకున్న నైటీలు, నైట్ సూట్లు మరియు మరెన్నో.",
+    "image": "",
+    "link": "shop.html?cat=nightwear",
+    "active": true
+   },
+   {
+    "title": "20 Years of Trust",
+    "title_te": "20 ఏళ్ల నమ్మకం",
+    "subtitle": "Rajahmundry's neighbourhood shop for innerwear and nightwear.",
+    "subtitle_te": "రాజమహేంద్రవరం మహిళల నమ్మకమైన నైట్‌వేర్, ఇన్నర్‌వేర్ షాప్.",
+    "image": "",
+    "link": "about.html",
+    "active": true
+   }
+  ],
+  "offers": [
+   {
+    "title": "Festival Offer",
+    "title_te": "పండుగ ఆఫర్",
+    "text": "Special prices on selected night suits. Visit the shop or order on WhatsApp.",
+    "text_te": "ఎంపిక చేసిన నైట్ సూట్లపై ప్రత్యేక ధరలు. షాప్‌కి రండి లేదా వాట్సాప్‌లో ఆర్డర్ చేయండి.",
+    "active": true
+   }
+  ],
+  "testimonials": [
+   {
+    "name": "Customer, Rajahmundry",
+    "text": "SAMPLE – replace with a real customer review.",
+    "text_te": "నమూనా – నిజమైన కస్టమర్ రివ్యూతో మార్చండి."
+   }
+  ]
+ }
 }
