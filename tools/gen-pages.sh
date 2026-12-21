@@ -10,10 +10,10 @@ cat > "$1" <<EOF
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$3</title>
 <meta name="description" content="$4">
-<meta name="keywords" content="nighties in Rajahmundry, night suits Rajahmundry, innerwear shop Rajahmundry, ladies innerwear Rajamahendravaram, Sri Santhi Selection, రాజమహేంద్రవరం నైటీలు, నైట్ సూట్లు, ఇన్నర్‌వేర్ షాప్">
+<meta name="keywords" content="SriSanthiSelection.com, nighties in Rajahmundry, night suits Rajahmundry, innerwear shop Rajahmundry, ladies innerwear Rajamahendravaram, Sri Santhi Selection, శ్రీ శాంతి సెలక్షన్, రాజమహేంద్రవరం నైటీలు, నైట్ సూట్లు, ఇన్నర్‌వేర్ షాప్">
 <link rel="canonical" href="$U$5">
 <meta name="theme-color" content="#7b1230">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Sri Santhi Selection">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SriSanthiSelection.com">
 <meta property="og:title" content="$3"><meta property="og:description" content="$4">
 <meta property="og:url" content="$U$5"><meta property="og:image" content="$U/img/og-image.svg"><meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,10 +37,10 @@ foot() { cat >> "$1" <<'EOF'
 </body></html>
 EOF
 }
-LB='<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Sri Santhi Selection","alternateName":"శ్రీ శాంతి సెలక్షన్","description":"Women'"'"'s nighties, night suits and innerwear shop in Rajahmundry, trusted for about 20 years.","url":"https://srisanthiselection.com","telephone":"+917207634772","image":"https://srisanthiselection.com/img/og-image.svg","priceRange":"₹₹","address":{"@type":"PostalAddress","streetAddress":"Kandakam Road, opposite Durgamma Temple","addressLocality":"Rajahmundry","addressRegion":"Andhra Pradesh","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":17.0057411,"longitude":81.7716952},"hasMap":"https://www.google.com/maps/place/SRI+SANTHI+SELECTION/@17.0057411,81.7716952,17z","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"21:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"16:00","closes":"20:30"}]}</script>'
+LB='<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Sri Santhi Selection","alternateName":["SriSanthiSelection.com","శ్రీ శాంతి సెలక్షన్"],"description":"Women'"'"'s nighties, night suits and innerwear shop in Rajahmundry, trusted for about 20 years.","url":"https://srisanthiselection.com","telephone":"+917207634772","image":"https://srisanthiselection.com/img/og-image.svg","priceRange":"₹₹","address":{"@type":"PostalAddress","streetAddress":"Kandakam Road, opposite Durgamma Temple","addressLocality":"Rajahmundry","addressRegion":"Andhra Pradesh","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":17.0057411,"longitude":81.7716952},"hasMap":"https://www.google.com/maps/place/SRI+SANTHI+SELECTION/@17.0057411,81.7716952,17z","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"21:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"16:00","closes":"20:30"}]}</script>'
 
 # ---------- HOME ----------
-head index.html home "Sri Santhi Selection – Nighties, Night Suits &amp; Innerwear in Rajahmundry | శ్రీ శాంతి సెలక్షన్" "Women's nighties, night suits and innerwear shop in Rajahmundry (Rajamahendravaram). Trusted for 20 years. Kandakam Road, opposite Durgamma Temple. Order on WhatsApp." / "$LB"
+head index.html home "SriSanthiSelection.com – Nighties, Night Suits &amp; Innerwear in Rajahmundry | శ్రీ శాంతి సెలక్షన్" "Women's nighties, night suits and innerwear shop in Rajahmundry (Rajamahendravaram). Trusted for 20 years. Kandakam Road, opposite Durgamma Temple. Order on WhatsApp." / "$LB"
 cat >> index.html <<'EOF'
 <section id="hero" class="hero" aria-roledescription="carousel" aria-label="Featured offers">
   <div id="slides" class="slides"><div class="slide v0"><div class="wrap sin"><div class="stext"><h1>Soft Nights, Easy Days</h1><p>Nighties, night suits and more, chosen for comfort.</p></div></div></div></div>
@@ -72,7 +72,7 @@ EOF
 foot index.html
 
 # ---------- SHOP ----------
-head shop.html shop "Nighties, Night Suits &amp; Innerwear – Shop | Sri Santhi Selection Rajahmundry" "Browse nighties, night suits, bras, panties and camisoles at Sri Santhi Selection, Rajahmundry. Prices, sizes and easy WhatsApp ordering." /shop
+head shop.html shop "Nighties, Night Suits &amp; Innerwear – Shop | SriSanthiSelection.com Rajahmundry" "Browse nighties, night suits, bras, panties and camisoles at SriSanthiSelection.com, Rajahmundry. Prices, sizes and easy WhatsApp ordering." /shop
 cat >> shop.html <<'EOF'
 <section class="sec"><div class="wrap"><h1 class="h2" id="shopTitle" data-i18n="allProducts"></h1>
   <div id="chips" class="chips" role="group" aria-label="Categories"></div><div id="subchips" class="chips"></div>
@@ -82,7 +82,7 @@ EOF
 foot shop.html
 
 # ---------- WISHLIST ----------
-head wishlist.html wishlist "Your favourites – Sri Santhi Selection Rajahmundry" "Products you saved on this phone." /wishlist
+head wishlist.html wishlist "Your favourites – SriSanthiSelection.com Rajahmundry" "Products you saved on this phone." /wishlist
 cat >> wishlist.html <<'EOF'
 <section class="sec"><div class="wrap"><h1 class="h2" data-i18n="wishlistTitle"></h1><div id="grid" class="grid"></div></div></section>
 EOF
@@ -90,14 +90,14 @@ foot wishlist.html
 sed -i 's|<meta name="description"|<meta name="robots" content="noindex"><meta name="description"|' wishlist.html
 
 # ---------- PRODUCT ----------
-head product.html product "Product – Sri Santhi Selection Rajahmundry" "Product details, sizes and price at Sri Santhi Selection, Rajahmundry. Order on WhatsApp." /product
+head product.html product "Product – SriSanthiSelection.com Rajahmundry" "Product details, sizes and price at SriSanthiSelection.com, Rajahmundry. Order on WhatsApp." /product
 cat >> product.html <<'EOF'
 <section class="sec"><div class="wrap"><a class="back" href="shop.html">‹ <span data-i18n="back"></span></a><div id="pd" class="pd"><p class="center" data-i18n="loading"></p></div></div></section>
 EOF
 foot product.html
 
 # ---------- ABOUT ----------
-head about.html about "About Sri Santhi Selection – 20 Years of Trust in Rajahmundry" "The story of Sri Santhi Selection: a trusted women's nightwear and innerwear shop on Kandakam Road, Rajahmundry, serving families for about 20 years." /about
+head about.html about "About SriSanthiSelection.com – 20 Years of Trust in Rajahmundry" "The story of SriSanthiSelection.com: a trusted women's nightwear and innerwear shop on Kandakam Road, Rajahmundry, serving families for about 20 years." /about
 cat >> about.html <<'EOF'
 <section class="sec"><div class="wrap about"><div><h1 class="h2" data-i18n="aboutTitle"></h1><p data-i18n="aboutP1"></p><p data-i18n="aboutP2"></p><p data-i18n="aboutP3"></p>
   <p><a class="btn btn-maroon" href="contact.html" data-i18n="heroCta2"></a></p></div>
@@ -106,7 +106,7 @@ EOF
 foot about.html
 
 # ---------- CONTACT ----------
-head contact.html contact "Contact Sri Santhi Selection – Address, Phone, WhatsApp &amp; Map, Rajahmundry" "Visit Sri Santhi Selection on Kandakam Road, opposite Durgamma Temple, Rajahmundry. Call or WhatsApp +91 7207634772. Shop timings and Google Maps directions." /contact "$LB"
+head contact.html contact "Contact SriSanthiSelection.com – Address, Phone, WhatsApp &amp; Map, Rajahmundry" "Visit SriSanthiSelection.com on Kandakam Road, opposite Durgamma Temple, Rajahmundry. Call or WhatsApp +91 7207634772. Shop timings and Google Maps directions." /contact "$LB"
 cat >> contact.html <<'EOF'
 <section class="sec"><div class="wrap"><h1 class="h2" id="contact" data-i18n="contactTitle"></h1><div class="contact">
  <div><h2 class="h3" data-i18n="address"></h2><p>Kandakam Road, opposite Durgamma Temple,<br>Rajahmundry (Rajamahendravaram), Andhra Pradesh</p>
@@ -124,7 +124,7 @@ EOF
 foot contact.html
 
 # ---------- 404 ----------
-head 404.html nf "Page not found – Sri Santhi Selection" "Page not found." /404
+head 404.html nf "Page not found – SriSanthiSelection.com" "Page not found." /404
 cat >> 404.html <<'EOF'
 <section class="sec"><div class="wrap center"><h1 class="h2">404</h1><p>Sorry, we could not find that page.</p><p><a class="btn btn-maroon" href="index.html">Home</a></p></div></section>
 EOF

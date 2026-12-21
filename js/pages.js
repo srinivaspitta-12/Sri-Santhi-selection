@@ -68,7 +68,7 @@
         const title = q ? `${list.length} ${t("results")} “${q}”` : tag === "offer" ? t("sale") : tag === "new" ? t("newArrivalsM") : sub ? subName(cat, sub) : cat ? catName(cat) : t("allProducts");
         $("#shopTitle").textContent = title;
         const co = C.categories.find(c => c.slug === cat);
-        setMeta({ title: `${q ? "Search" : tag === "offer" ? "Sale & Offers" : co ? co.en : "Nightwear, Bras, Panties & More"} in Rajahmundry – Sri Santhi Selection` });
+        setMeta({ title: `${q ? "Search" : tag === "offer" ? "Sale & Offers" : co ? co.en : "Nightwear, Bras, Panties & More"} in Rajahmundry | SriSanthiSelection.com` });
       };
       document.addEventListener("click", e => {
         const b = e.target.closest(".chip"); if (!b || b.dataset.k === undefined) return; const [k, v] = b.dataset.k.split(":");
@@ -111,7 +111,7 @@
             </div>
             <p class="note">${t("payAtShop")}</p>
           </div>`;
-        setMeta({ title: `${p.name} – Price ${rupee(p.price)} | Sri Santhi Selection Rajahmundry`, desc: `${p.name} at Sri Santhi Selection, Rajahmundry. ${p.description}`.slice(0, 160), image: p.images[0] || "" });
+        setMeta({ title: `${p.name} – Price ${rupee(p.price)} | SriSanthiSelection.com, Rajahmundry`, desc: `${p.name} at SriSanthiSelection.com, Rajahmundry. ${p.description}`.slice(0, 160), image: p.images[0] || "" });
       };
       render();
       box.addEventListener("click", e => {

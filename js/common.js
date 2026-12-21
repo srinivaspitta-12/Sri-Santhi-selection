@@ -98,7 +98,7 @@
         <button class="tb-lang" id="langBtn" type="button" lang="en"><span data-i18n="lang"></span></button></div></div>
       <header class="hdr"><div class="wrap hdr-grid">
         <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="drawer" data-i18n-aria="menu"><span></span><span></span><span></span></button>
-        <a class="logo" href="index.html">SriSanthiSelection.com</a>
+        <a class="logo" href="index.html"><span class="logo-main">SriSanthiSelection.com</span><span class="logo-te">${esc(S.nameTe)}</span></a>
         <form class="search" id="searchForm" role="search" action="shop.html"><input id="searchInput" name="q" type="search" value="${esc(q)}" data-i18n-ph="searchPh" data-i18n-aria="search" autocomplete="off"><button type="submit" data-i18n-aria="search">${ic.search}</button></form>
         <button class="sg-btn" id="sgBtn" type="button">${ic.ruler}<span data-i18n="sizeGuide"></span></button>
         <div class="icons">
@@ -153,7 +153,7 @@
     const so = S.social;
     $("#site-footer").innerHTML = `
       <footer class="ftr"><div class="wrap ftr-grid">
-        <div><h2 data-i18n="topCategories"></h2><ul class="plain">${CATS.map(c => `<li><a href="shop.html?cat=${c.slug}">${esc(pick(c.en, c.te))}</a></li>`).join("")}</ul></div>
+        <div><div class="ftr-brand"><b>SriSanthiSelection.com</b><span>${esc(S.nameTe)}</span></div><h2 data-i18n="topCategories"></h2><ul class="plain">${CATS.map(c => `<li><a href="shop.html?cat=${c.slug}">${esc(pick(c.en, c.te))}</a></li>`).join("")}</ul></div>
         <div><h2 data-i18n="helpT"></h2><ul class="plain">
           <li><a href="contact.html#contact" data-i18n="footContact"></a></li><li><a href="#" id="sgLink" data-i18n="sizeGuide"></a></li>
           <li><a href="about.html" data-i18n="footAbout"></a></li><li><a href="contact.html" data-i18n="footStore"></a></li><li><a href="wishlist.html" data-i18n="wishlist"></a></li></ul></div>
@@ -161,7 +161,7 @@
           <p><a href="${esc(S.directionsUrl)}" target="_blank" rel="noopener" data-i18n="getDirections"></a></p>
           <p><a class="btn btn-wa" href="${waLink("Hello Sri Santhi Selection, I would like to know about your products.")}" target="_blank" rel="noopener">${ic.wa}WhatsApp +91 ${S.phone}</a></p>
           <ul class="plain soc"><li><a href="${esc(so.facebook)}" target="_blank" rel="noopener">Facebook</a></li><li><a href="${esc(so.instagram)}" target="_blank" rel="noopener">Instagram</a></li><li><a href="${esc(so.youtube)}" target="_blank" rel="noopener">YouTube</a></li></ul></div>
-      </div><div class="wrap copy">© ${new Date().getFullYear()} ${esc(S.name)}, Rajahmundry. <span data-i18n="rights"></span></div></footer>
+      </div><div class="wrap copy">© ${new Date().getFullYear()} SriSanthiSelection.com, Rajahmundry. <span data-i18n="rights"></span></div></footer>
       <div class="stickybar" role="group" aria-label="Quick contact">
         <a class="btn btn-wa" href="${waLink("Hello Sri Santhi Selection, I would like to know about your products.")}" target="_blank" rel="noopener">${ic.wa}<span data-i18n="waOrder"></span></a>
         <a class="btn btn-call" href="tel:+91${S.phone}">${ic.call}<span data-i18n="callNow"></span></a></div>`;
